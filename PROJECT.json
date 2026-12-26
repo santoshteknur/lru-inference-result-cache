@@ -1,0 +1,8 @@
+{
+  "origin": "techbeyond-engineering-hub",
+  "day": "2026-12-26",
+  "sha256": "2d153b37382cda85d1c83a7fe93bcb28e5eb1fed1c204dadff367a916fdc53fc",
+  "title": "LRU inference result cache",
+  "source": "https://docs.python.org/3/library/collections.html",
+  "ai_assisted": true
+}
